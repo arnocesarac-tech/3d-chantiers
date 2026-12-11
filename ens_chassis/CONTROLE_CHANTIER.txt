@@ -1,0 +1,30 @@
+CONTROLE CHANTIER 3D
+====================
+
+Chantier : ens_chassis
+Date preparation : 11/12/2026 11:30
+Fichier 3D source : \\NASQNAP\Commun_Ecriture\MISSLER\BE\TEST_TOPSOLID_3D_QR\01_EXPORT_TOPSOLID_ICI\422_26JPC_EES_TGI_NANCY\ens_chassis.wrl
+Taille source : 892.9 Ko
+Lien QR : https://arnocesarac-tech.github.io/3d-chantiers/ens_chassis/
+Page 3D : \\NASQNAP\Commun_Ecriture\MISSLER\BE\TEST_TOPSOLID_3D_QR\05_CHANTIERS_PREPARES\ens_chassis\index.html
+GLB : non genere
+QR SVG : \\NASQNAP\Commun_Ecriture\MISSLER\BE\TEST_TOPSOLID_3D_QR\03_QR_CODES\QR_ens_chassis_20261211_1130.svg
+QR PDF : \\NASQNAP\Commun_Ecriture\MISSLER\BE\TEST_TOPSOLID_3D_QR\03_QR_CODES\QR_ens_chassis_20261211_1130.pdf
+
+Fichiers a uploader sur GitHub :
+- CONTROLE_CHANTIER.txt : 1.1 Ko
+- ens_chassis_lien_3d.txt : 662 o
+- index.html : 25.4 Ko
+- modele.wrl : 892.9 Ko
+
+Textures referencees par le WRL et copiees :
+- aucune
+
+Textures referencees mais introuvables :
+- aucune
+
+Fichiers donnees detectes dans le dossier export :
+- aucun CSV/TXT/XML/XLS/XLSX/XLSM detecte
+
+Conclusion :
+- Preparation OK pour upload manuel GitHub.
